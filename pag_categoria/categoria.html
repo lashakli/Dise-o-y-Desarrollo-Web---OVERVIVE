@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OVERVIVE - Categoría</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="../iconos/icono.png">
+</head>
+<body>
+    <!-- ENCABEZADO -->
+     <header>
+        <section id="logo">
+            <a href="../inicio.html">
+                <img src="logo/logo.png" alt=""></a>
+            <a href="../inicio.html">
+                <h1>OVERVIVE</h1>
+            </a>
+        </section>
+
+        <nav id="menu1">
+            <a href="../pag_genero/mujer/genero_mujer.html">Mujeres</a>
+            <a href="../pag_genero/hombre/genero_hombre.html">Hombres</a>
+            <a href="../pag_genero/niño/genero_niño.html">Niños</a>
+        </nav>
+
+        <section id="buscador">
+            <input type="text" placeholder="Buscar...">
+        </section>
+
+        <section id="iconos">
+            <a href="../pag_wishlist/wishlist.html"><img src="imagenes/wishlist.png" alt=""></a>
+            <a href="../pag_producto_y_carrito/carrito.html"><img src="imagenes/carrito.png" alt=""></a>                  <!--LINKEARLO CON PAG CARRITO-->
+            <a href="../pag_cuenta/index.html"><img src="imagenes/cuenta.png" alt=""></a>                   <!--LINKEARLO CON PAG CUENTA-->
+        </section>
+    </header>
+
+     <!-- CONTENIDO PRINCIPAL -->
+      <main class="pagina-catalogo">
+
+        <!-- RUTA Y TITULO -->
+         <div class="ruta-catalogo">
+            <p>Inicio > Catagorias > Polos y Tops</p>
+            <h2>Polos y Tops (24)</h2>
+         </div>
+
+         <!-- CATALOGO -->
+          <section class="contenido-catalogo">
+
+            <!-- FILTROS -->
+             <aside class="filtros-catalogo">
+
+                <h3>☰ FILTROS</h3>
+
+                <!-- CATEGORIAS -->
+                 <div class="filtro">
+                    <h3>Categorias</h3>
+
+                    <label><input type="checkbox"> Polos & Tops </label>
+                    <label><input type="checkbox"> Pantalones </label>
+                    <label><input type="checkbox"> Vestidos </label>
+                    <label><input type="checkbox"> Casacas & Poleras </label>
+                 </div>
+
+                 <!-- TALLAS -->
+                  <div class="filtro">
+                    <h3>Tallas</h3>
+
+                    <div class="tallas">
+                        <label><input type="checkbox">XS</label>
+                        <label><input type="checkbox">S</label>
+                        <label><input type="checkbox">M</label>
+                        <label><input type="checkbox">L</label>
+                    </div>
+                  </div>
+
+                  <!-- PRECIO -->
+                   <div class="filtro">
+                    <h3>Precio</h3>
+
+                    <input type="range" min="30" max="60" value="60">
+                    <p>S/30 - S/60</p>
+                   </div>
+
+                   <!-- COLOR-->
+                    <div class="filtro">
+                    <h3>Color</h3>
+
+                    <div class="colores-filtro">
+                        <span class="negro"></span>
+                        <span class="gris"></span>
+                        <span class="blanco"></span>
+                        <span class="rojo"></span>
+                        <span class="verde"></span>
+                        <span class="azul"></span>
+                        <span class="morado"></span>
+                    </div>
+                   </div>
+
+                   <button class="limpiar-filtros" type="button">
+                    Limpiar filtros
+                   </button>
+             </aside>
+
+             <!-- PRODUCTOS -->
+              <div class="zona-productos">
+
+                <div class="orden-productos">
+                <select>
+                    <option>Más vendidos</option>
+                    <option>Más caros</option>
+                    <option>Más baratos</option>
+                </select>
+                </div>
+
+                <div class="cuadricula-catalogo">
+                    
+                <!-- PRODUCTO 1 -->
+                 <a href="../pag_producto_y_carrito/producto.html">
+                    <article class="producto-catalogo">
+                    <div class="imagen-catalogo">
+                        <img src="../fotos/hombre/5-polo.png" alt="">
+                    </div>
+                    <p>Polo Oversize</p>
+                    <p class="precio-catalogo">S/49.90</p>
+                    <div class="colores-producto">
+                        <span class="rojo"></span>
+                        <span class="negro"></span>
+                        <span class="gris"></span>
+                    </div>
+                    <button type="button">🛒 Agregar</button>
+                 </article>
+                 </a>
+
+                 <!-- PRODUCTO 2 -->
+                  <a href="../pag_producto_y_carrito/producto.html">
+                    <article class="producto-catalogo">
+                    <div class="imagen-catalogo">
+                        <img src="../fotos/hombre/17-pantalon.png" alt="">
+                    </div>
+                    <p>Pantalon Cargo para Hombre</p>
+                    <p class="precio-catalogo">S/49.90</p>
+                    <div class="colores-producto">
+                        <span class="rojo"></span>
+                        <span class="negro"></span>
+                        <span class="gris"></span>
+                    </div>
+                    <button type="button">🛒 Agregar</button>
+                 </article>
+                 </a>
+
+                  <!-- PRODUCTO 3 -->
+                   <a href="../pag_producto_y_carrito/producto.html">
+                        <article class="producto-catalogo">
+                            <div class="imagen-catalogo">
+                                <img src="../fotos/mujer/15-shortfalda.png" alt="">
+                            </div>
+                            <p>Shortfalda</p>
+                            <p class="precio-catalogo">S/49.90</p>
+                            <div class="colores-producto">
+                                <span class="rojo"></span>
+                                <span class="negro"></span>
+                                <span class="gris"></span>
+                            </div>
+                        <button type="button">🛒 Agregar</button>
+                        </article>
+                    </a>
+
+                   <!-- PRODUCTO 4 -->
+                    <a href="../pag_producto_y_carrito/producto.html">
+                    <article class="producto-catalogo">
+                    <div class="imagen-catalogo">
+                        <img src="../fotos/mujer/20-vestido.png" alt="">
+                    </div>
+                    <p>Vestido Largo</p>
+                    <p class="precio-catalogo">S/49.90</p>
+                    <div class="colores-producto">
+                        <span class="rojo"></span>
+                        <span class="negro"></span>
+                        <span class="gris"></span>
+                    </div>
+                    <button type="button">🛒 Agregar</button>
+                 </article>
+                 </a>
+
+                    <!-- PRODUCTO 5 -->
+                     <a href="../pag_producto_y_carrito/producto.html">
+                    <article class="producto-catalogo">
+                    <div class="imagen-catalogo">
+                        <img src="../fotos/hombre/8-polera.png" alt="">
+                    </div>
+                    <p>Polera para Hombre</p>
+                    <p class="precio-catalogo">S/49.90</p>
+                    <div class="colores-producto">
+                        <span class="rojo"></span>
+                        <span class="negro"></span>
+                        <span class="gris"></span>
+                    </div>
+                    <button type="button">🛒 Agregar</button>
+                 </article>
+                 </a>
+
+                     <!-- PRODUCTO 6 -->
+                      <a href="../pag_producto_y_carrito/producto.html">
+                    <article class="producto-catalogo">
+                    <div class="imagen-catalogo">
+                        <img src="../fotos/mujer/7-casaca.png" alt="">
+                    </div>
+                    <p>Casaca para Mujer</p>
+                    <p class="precio-catalogo">S/49.90</p>
+                    <div class="colores-producto">
+                        <span class="rojo"></span>
+                        <span class="negro"></span>
+                        <span class="gris"></span>
+                    </div>
+                    <button type="button">🛒 Agregar</button>
+                 </article>
+                 </a>
+
+                      <!-- PRODUCTO 7 -->
+                     <a href="../pag_producto_y_carrito/producto.html">
+                    <article class="producto-catalogo">
+                    <div class="imagen-catalogo">
+                        <img src="../fotos/niños/19-polera.png" alt="">
+                    </div>
+                    <p>Polera para Niños</p>
+                    <p class="precio-catalogo">S/49.90</p>
+                    <div class="colores-producto">
+                        <span class="rojo"></span>
+                        <span class="negro"></span>
+                        <span class="gris"></span>
+                    </div>
+                    <button type="button">🛒 Agregar</button>
+                 </article>
+                 </a>
+
+                       <!-- PRODUCTO 8 -->
+                        <a href="../pag_producto_y_carrito/producto.html">
+                    <article class="producto-catalogo">
+                    <div class="imagen-catalogo">
+                        <img src="../fotos/niños/9-vestido.png" alt="">
+                    </div>
+                    <p>Vestido para Niñas</p>
+                    <p class="precio-catalogo">S/49.90</p>
+                    <div class="colores-producto">
+                        <span class="rojo"></span>
+                        <span class="negro"></span>
+                        <span class="gris"></span>
+                    </div>
+                    <button type="button">🛒 Agregar</button>
+                 </article>
+                 </a>
+
+                <!-- PAGINACION -->
+                 <div class="paginacion">
+                    <span>‹</span>
+                    <span>1</span>
+                    <span>2</span>
+                    <span>3</span>
+                    <span>›</span>
+                 </div>
+              </div>
+          </section>
+
+      <!-- PIE DE PAGINA -->
+       <footer>
+        <div id="propaganda">
+            <h3>Suscríbete y recibe 10% OFF:</h3>
+            <section id="correo">
+            <input type="email" placeholder="Tu correo electrónico...">
+            </section>
+            <button><a href="">Suscribirme</a></button>
+        </div>
+
+        <div id="info">
+            <nav id="menu3">
+                <a href="">Visa</a>
+                <a href="">Yape</a>
+                <a href="">Mastercard</a>
+            </nav>
+
+            <nav id="menu4">
+                <a href="../pag_sobre_nosotros/index.html">Sobre nosotros</a>
+                <a href="../pag_terminos_y_condiciones/index.html">Términos y Condiciones</a>
+                <a href="../pag_reclamos/index.html">Reclamos</a>
+            </nav>
+
+            <section id="redes">
+                <a href="https://www.whatsapp.com/about"><img src="imagenes/whatsapp.png" alt=""></a>
+                <a href="https://about.instagram.com/"><img src="imagenes/instagram.png" alt=""></a>
+                <a href="https://www.tiktok.com/about?lang=en"><img src="imagenes/tiktok.png" alt=""></a>
+                <p>
+                    OVERVIVE © 2026.
+                </p>
+            </section>
+        </div>
+        
+    </footer>
+</body>
+</html>
