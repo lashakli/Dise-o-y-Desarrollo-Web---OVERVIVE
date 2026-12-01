@@ -1,0 +1,401 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: white;
+    color: #333;
+    background-image: url(imagenes/fondo.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+@font-face {
+    font-family: droid;
+    src: url(font/droid.ttf);
+}
+
+h1, h2, h3, p, span, a {
+    font-family: droid;
+}
+
+header {
+    width: 100%;
+    background-color: black;
+    padding: 15px 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+#logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#logo img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+#logo a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#menu1 {
+    width: auto;
+    background-color: #c5407f;
+    display: flex;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+#menu1 a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px 21px;
+    transition: 1s;
+}
+
+#menu1 a:hover {
+    background-color: white;
+    color: #c5407f;
+    transform: scale(1.07);
+}
+
+#buscador {
+    width: 350px;
+}
+#buscador input{
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 4px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+#iconos {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+#iconos img {
+    width: 27px;
+    cursor: pointer;
+    transition: 1s;
+}
+
+#iconos img:hover {
+    transform: scale(1.3);
+}
+
+.contenedor {
+    width: 92%;
+    margin: 20px auto;
+    max-width: 1300px;
+}
+
+.ruta {
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+.ruta a {
+    color: black;
+}
+.contenido {
+    display: flex;
+    gap: 20px;
+}
+.menu {
+    width: 28%;
+    border: 1px solid #888;
+    background-color: whitesmoke;
+    border-radius: 6px;
+    padding: 25px;
+}
+.menu h3 {
+    font-size: 17px;
+    font-weight: normal;
+    margin-bottom: 18px;
+}
+.usuario {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+}
+.icono {
+    font-size: 22px;
+}
+.correo {
+    font-size: 12px;
+    margin: 10px 0 20px;
+}
+.menu hr {
+    border: none;
+    border-top: 1px solid #aaa;
+    margin: 15px 0;
+}
+.menu ul {
+    list-style: none;
+    font-size: 15px;
+    line-height: 35px;
+}
+.boton-secundario {
+    display: block;
+    width: 135px;
+    padding: 10px;
+    margin: 15px auto;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background: #ddd;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+.boton-secundario:hover {
+    background: #c8c8c8;
+}
+.perfil {
+    flex: 1;
+    border: 1px solid #888;
+    background-color: whitesmoke;
+    border-radius: 6px;
+    padding: 30px;
+}
+.subtitulo {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.perfil h3 {
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+.campos {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px 30px;
+    margin-bottom: 20px;
+}
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.campo label {
+    font-size: 13px;
+    font-weight: 600;
+}
+.campo input {
+    width: 100%;
+    height: 38px;
+    padding: 8px 12px;
+    border: 1px solid #888;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.titulo-preferencias {
+    margin-top: 25px;
+}
+
+.preferencias {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding: 0 10px;
+}
+
+.preferencias label {
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    line-height: 1.4;
+}
+
+.preferencias input {
+    accent-color: #555;
+}
+
+.botones {
+    display: flex;
+    justify-content: flex-end; 
+    gap: 15px;
+    margin-top: 30px;
+}
+.botones button {
+    padding: 11px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+.btn-guardar {
+    background: #ddd;
+    border: 1px solid #bbb;
+    transition: background 0.2s ease;
+}
+.btn-guardar:hover {
+    background: #cccccc;
+}
+.btn-eliminar {
+    background: #d71920;
+    color: white;
+    border: 1px solid #a00;
+    transition: background 0.2s ease;
+}    
+.btn-eliminar:hover {
+    background: #b51318;
+}
+footer {
+    background-color: black;
+    color: white;
+    padding: 60px 8% 40px 8%;
+    margin-top: 100px;
+}
+
+#propaganda {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border: 2px solid #7f4d99;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+}
+
+#propaganda h3 {
+    font-size: 18px;
+    color: white;
+}
+
+#correo input {
+    padding: 10px 15px;
+    width: 250px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+
+#propaganda button {
+    background-color: #7f4d99;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 1s;
+}
+
+#propaganda button a {
+    text-decoration: none;
+    color: white;
+}
+
+#propaganda button:hover {
+    background-color: #4765ad;
+    transform: scale(1.1);
+}
+
+#info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#menu3, #menu4 {
+    display: inline-block;
+    margin-right: 40px;
+}
+
+#menu3 a, #menu4 a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    margin-right: 10px;
+    transition:1s;
+}
+
+#menu3 a:hover, #menu4 a:hover {
+    color: #c5407f;
+    transform: scale(1.1);
+}
+
+#redes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+#redes img {
+    width: 22px;
+    cursor: pointer;
+    transition: 1s;
+}
+
+#redes img:hover {
+    transform: scale(1.3);
+}
+
+#redes p {
+    font-size: 13px;
+    color: white;
+    margin-left: 10px;
+}
+
+@media (max-width: 700px) {
+    .encabezado {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .contenido {
+        flex-direction: column;
+    }
+
+    .menu {
+        width: 100%;
+    }
+
+    .campos {
+        grid-template-columns: 1fr;
+    }
+
+    .suscripcion,
+    .pie {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}

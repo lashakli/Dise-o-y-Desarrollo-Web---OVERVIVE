@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OVERVIVE - Mi Cuenta</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="../iconos/icono.png">
+</head>
+<body>
+
+    <header>
+        <section id="logo">
+            <a href="../inicio.html">
+                <img src="imagenes/logo.png" alt=""></a>
+            <a href="../inicio.html">
+                <h1>OVERVIVE</h1>
+            </a>
+        </section>
+
+        <nav id="menu1">
+            <a href="../pag_genero/mujer/genero_mujer.html">Mujeres</a>
+            <a href="../pag_genero/hombre/genero_hombre.html">Hombres</a>
+            <a href="../pag_genero/niño/genero_niño.html">Niños</a>
+        </nav>
+
+        <section id="buscador">
+            <input type="text" placeholder="Buscar...">
+        </section>
+
+        <section id="iconos">
+            <a href="../pag_wishlist/wishlist.html"><img src="imagenes/wishlist.png" alt=""></a>
+            <a href="../pag_producto_y_carrito/carrito.html"><img src="imagenes/carrito.png" alt=""></a>              
+            <a href="index.html"><img src="imagenes/cuenta.png" alt=""></a>                
+        </section>
+    </header>
+
+    <main class="contenedor">
+        <div class="ruta">
+            <a href="#">Mi Cuenta</a> &gt; Mi Perfil
+        </div>
+
+        <div class="contenido"> 
+            <aside class="menu">
+                <h3>Menú de cuenta</h3>
+                <div class="usuario">
+                    <span class="icono">👤</span>
+                    <span>Hola, Camila Rojas</span>
+                </div>
+                <p class="correo">camila.rojas.q@gmail.com</p>    
+                <hr>
+                <ul class="menu-cuenta">
+                    <li><a href="index.html">☑ Mi perfil</a></li>
+                    <li><a href="../pag_producto_y_carrito/carrito.html">□ Mi carrito (2)</a></li>
+                    <li><a href="">□ Mis direcciones</a></li>
+                    <li><a href="../pag_wishlist/wishlist.html">□ Wish List (3)</a></li>
+                    <li><a href="">□ Configuración</a></li>
+                </ul>               
+                <hr>               
+                <button class="boton-secundario">Cambiar de Cuenta</button>
+                <button class="boton-secundario">Cerrar Sesión</button>
+            </aside>
+            <section class="perfil">
+                <p class="subtitulo">Datos Personales y Configuración</p>
+                <h3>Información Personal</h3>
+                
+                <div class="campos">
+                    <div class="campo">
+                        <label>Nombre completo:</label>
+                        <input type="text" value="Camila Valentina Rojas Quispe">
+                    </div>
+                    <div class="campo">
+                        <label>Teléfono</label>
+                        <input type="text" value="+51 948 312 705">
+                    </div>
+                    <div class="campo">
+                        <label>Correo electrónico</label>
+                        <input type="text" value="camila.rojas.q@gmail.com">
+                    </div>
+                    <div class="campo">
+                        <label>Documento (DNI/CE)</label>
+                        <input type="text" value="74182936">
+                    </div>
+                </div>
+
+                <h3 class="titulo-preferencias">Preferencias de comunicación</h3>
+                <div class="preferencias">
+                    <label><input type="checkbox"> Quiero recibir alertas exclusivas y novedades por correo electrónico.</label>
+                    <label><input type="checkbox"> Recibir alertas de stock y ofertas por Whatsapp / SMS.</label>
+                    <label><input type="checkbox"> Recibir recomendaciones personalizadas de ropa según mi elección.</label>
+                    <label><input type="checkbox" checked> Notificarme cuando los productos de mi WishList estén en Stock.</label>
+                </div>
+
+                <div class="botones">
+                    <button class="btn-guardar">Guardar Cambios</button>
+                    <button class="btn-eliminar">Eliminar Cuenta</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div id="propaganda">
+            <h3>Suscríbete y recibe 10% OFF:</h3>
+            <section id="correo">
+            <input type="email" placeholder="Tu correo electrónico...">
+            </section>
+            <button><a href="">Suscribirme</a></button>
+        </div>
+
+        <div id="info">
+            <nav id="menu3">
+                <a href="">Visa</a>
+                <a href="">Yape</a>
+                <a href="">Mastercard</a>
+            </nav>
+
+            <nav id="menu4">
+                <a href="../pag_sobre_nosotros/index.html">Sobre nosotros</a>
+                <a href="../pag_terminos_y_condiciones/index.html">Términos y Condiciones</a>
+                <a href="../pag_reclamos/index.html">Reclamos</a>
+            </nav>
+
+            <section id="redes">
+                <a href="https://www.whatsapp.com/about"><img src="imagenes/whatsapp.png" alt=""></a>
+                <a href="https://about.instagram.com/"><img src="imagenes/instagram.png" alt=""></a>
+                <a href="https://www.tiktok.com/about?lang=en"><img src="imagenes/tiktok.png" alt=""></a>
+                <p>
+                    OVERVIVE © 2026.
+                </p>
+            </section>
+        </div>
+        
+    </footer>
+
+</body>
+</html>
